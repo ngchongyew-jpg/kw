@@ -1,8 +1,0 @@
-{
-  "permissions": {
-    "allow": [
-      "Bash(SCRIPT=\"C:/Users/Andrew Ng/.claude/plugins/cache/superpowers-marketplace/superpowers/6.0.3/skills/subagent-driven-development/scripts/task-brief\"\nPLAN=\"C:/Users/Andrew Ng/Documents/LEAD-vibe-claude-27jun2026/landing-page-kw/docs/superpowers/plans/2026-06-27-kingdomwealth-landing-page.md\"\nOUT=\"C:/Users/Andrew Ng/Documents/LEAD-vibe-claude-27jun2026/landing-page-kw/.superpowers/sdd/task-1-brief.md\"\nbash \"$SCRIPT\" \"$PLAN\" 1 \"$OUT\")",
-      "PowerShell(New-Item *)"
-    ]
-  }
-}
