@@ -10,11 +10,12 @@ export default function LeadForm() {
 
   function handleSubmit(e: React.FormEvent) {
     e.preventDefault()
-    if (!email) {
+    const trimmed = email.trim()
+    if (!trimmed) {
       setError('Please enter your email address.')
       return
     }
-    if (!isValidEmail(email)) {
+    if (!isValidEmail(trimmed)) {
       setError('Please enter a valid email address.')
       return
     }
@@ -24,7 +25,7 @@ export default function LeadForm() {
 
   if (submitted) {
     return (
-      <div className="text-center py-4">
+      <div role="status" className="text-center py-4">
         <p className="text-forest-green font-semibold text-lg mb-3">
           You&apos;re in! Your guide is ready.
         </p>
